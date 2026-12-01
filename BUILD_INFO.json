@@ -61,14 +61,14 @@
   "pyodideIntegrationChecks": 5,
   "workerProtocolAssertions": 19,
   "offlineInstallerAssertions": 7,
-  "browserUITests": "17 passed; inlined assets; test hooks bypass combat and traversal",
+  "browserUITests": "17 passed; all 30 MCQs submitted, gates and scoring checked; test hooks bypass combat and traversal",
   "limitations": [
     "HTTP/HTTPS service worker and deployment not tested.",
     "Manual combat/mobile playthrough not tested.",
     "Client-side answer keys are inspectable."
   ],
-  "version": "original-christmas-all-worlds-v4",
-  "notes": "Original GIF is used by a native image layer behind the transparent gameplay canvas in all five worlds, as well as the setup screen. Removed old photo backgrounds; question bank and game mechanics unchanged.",
+  "version": "christmas-winter-combat-v6-music",
+  "notes": "Winter combat: snowmen, snow golems, rideable reindeer, Frost Werewolf and Santa Claus. Existing quiz and original GIF retained. Replaced synthesized BGM with supplied looping MP3 at soft volume.",
   "christmasAsset": {
     "sha256": "0559b6419f02b7ef2949f39dbcdd0ccb271adc6544b88589faf55e8d9d74c4af",
     "width": 1280,
@@ -77,5 +77,16 @@
     "frameDurationMs": 50,
     "loopDurationMs": 10000,
     "loop": "infinite"
-  }
+  },
+  "winterCombatTests": "23 passed; Chromium with inlined assets and test-only state hooks",
+  "backgroundMusic": {
+    "file": "assets/christmas-bgm.mp3",
+    "sha256": "e0db1e5061e6a55b5b0d7faccf77589bdd1df961b7dc9d9b65219d83a82f4c90",
+    "durationSeconds": 241.68,
+    "gain": 0.14,
+    "duckedGain": 0.065,
+    "masterGain": 0.9,
+    "loop": true
+  },
+  "musicTests": "12 Chromium inlined playback checks; 4 service-worker range unit checks; core engine passed. Live HTTP and physical-device listening not tested."
 }

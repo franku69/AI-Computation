@@ -1,0 +1,19 @@
+{
+  "checks": [
+    "no autoplay before starting",
+    "actual MP3 playing, loop enabled, Web Audio connected",
+    "normal gain 0.14",
+    "boss transition does not restart music",
+    "world transition does not restart music",
+    "quiz/menu ducking gain 0.065",
+    "M mutes and pauses music",
+    "M resumes same position",
+    "N toggles SFX independently",
+    "track loops at end",
+    "stopMusic pauses track",
+    "no uncaught JS errors"
+  ],
+  "errors": [],
+  "scope": "Chromium headless, inlined assets (HTTP blocked by environment), test-only hooks for transitions and actual media playback clock; audio output muted in test runner.",
+  "serviceWorkerUnitChecks": "4 passed: normal ranges, suffix range, unsatisfiable range; mocked CacheStorage. Live HTTP blocked."
+}

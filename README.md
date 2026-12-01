@@ -36,3 +36,9 @@ Run `node tests/smoke_test.cjs`, `node tests/core_test.cjs`, and `python tests/b
 
 ### Christmas edition
 The original 200-frame Christmas GIF plays in the setup and behind the gameplay canvas in all five worlds. Use a fresh browser port or hard refresh after replacing an earlier build.
+
+## Winter combat update
+Each world adds two snowmen (ranged snowballs) and two snow golems (five HP, telegraphed two-heart melee strikes) alongside the original mobs. Select Christmas Reindeer in setup and press R (or RIDE on touch) for 10 seconds of +60% running speed, followed by 20 seconds of active-play recovery. Ride ends on death or world transition. World 4 is Frost Werewolf; World 5 is Santa Claus. Boss HP, class points and quiz gates are unchanged.
+
+### Christmas music (v6)
+The supplied MP3 replaces the synthesized world and boss music. Playback starts after Begin Quiz, loops continuously across worlds, and is quieter during questions and menus. M toggles music, N toggles sound effects. Music pauses in hidden tabs and resumes from the same position. The original recording is unmodified; playback gain is reduced. Obtain the necessary music rights before publishing this build publicly.

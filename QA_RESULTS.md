@@ -18,3 +18,13 @@
 - PASS: Chromium with inline local assets and test-only world selection: start by team name, all five worlds rendered over the native original GIF, transparent canvas sky, and visible animation while the game simulation was paused. No JavaScript errors.
 - PASS: core and smoke tests, all 30 MCQs and answer key unchanged; original GIF byte-for-byte preserved. Legacy class/campus art removed; no live references remain in HTML/CSS/game/SW.
 - HTTP navigation was blocked by the browser environment; service-worker cache migration and full manual combat/traversal were not exercised.
+
+## Winter combat v5
+- `node tests/core_test.cjs` and `node tests/smoke_test.cjs`: passed.
+- `python tests/browser_ide_test.py`: 17 checks passed, including all 30 questions and scoring.
+- `python tests/winter_combat_test.py`: 23 checks passed, including enemy spawn counts in all worlds, aimed snowball, telegraphed golem damage, actual movement speed and ride duration/cooldown, boss profiles and defeat transitions.
+- Browser tests use local assets inlined and test-only hooks for deterministic combat and level selection. Live HTTP/service worker deployment, touch hardware, full manual traversal and difficulty balance were not tested.
+- Original Christmas GIF and questions.js verified unchanged against supplied archive.
+
+## v6 Christmas music
+12 Chromium playback/control checks passed with inlined assets and 4 cached byte-range unit checks passed. Live HTTP navigation was blocked by the environment, so actual service-worker deployment and physical-device audio loudness were not verified. Core engine tests passed.

@@ -305,3 +305,8 @@ button{cursor:pointer}button:disabled{opacity:.55;cursor:wait}button:focus-visib
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important}}
 
 .build-version{margin:12px 0 4px;color:#a9c9df;font:11px/1.6 Consolas,monospace;letter-spacing:.09em;text-align:center}
+
+/* Winter companion selection */
+@media(min-width:901px){.pet-grid{grid-template-columns:repeat(3,minmax(0,1fr));}}
+#rideTouch[hidden]{display:none!important;}
+#rideTouch:disabled{opacity:.45;}

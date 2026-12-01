@@ -5,15 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="description" content="A 30-question CS111 Lecture 11 AI and computation quiz adventure." />
   <title>BITBOUND — Lecture 11 Expedition</title>
-  <link rel="preload" as="image" href="assets/Cozy_Christmas_1280x960_Smooth.gif?v=lecture11aiv4christmasworlds" fetchpriority="high" />
-  <link rel="stylesheet" href="style.css?v=lecture11aiv4christmasworlds" />
-  <link rel="stylesheet" href="vendor/codemirror/editor.css?v=lecture11aiv4christmasworlds" />
-  <link rel="stylesheet" href="ide-v4.css?v=lecture11aiv4christmasworlds" />
+  <link rel="preload" as="image" href="assets/Cozy_Christmas_1280x960_Smooth.gif?v=lecture11aiv6christmasmusic" fetchpriority="high" />
+  <link rel="stylesheet" href="style.css?v=lecture11aiv6christmasmusic" />
+  <link rel="stylesheet" href="vendor/codemirror/editor.css?v=lecture11aiv6christmasmusic" />
+  <link rel="stylesheet" href="ide-v4.css?v=lecture11aiv6christmasmusic" />
   <link rel="icon" href="data:," />
 </head>
 <body>
   <div id="shell">
-    <img id="worldBackdrop" src="assets/Cozy_Christmas_1280x960_Smooth.gif?v=lecture11aiv4christmasworlds" alt="" aria-hidden="true" decoding="async">
+    <img id="worldBackdrop" src="assets/Cozy_Christmas_1280x960_Smooth.gif?v=lecture11aiv6christmasmusic" alt="" aria-hidden="true" decoding="async">
     <canvas id="game" width="1280" height="720" aria-label="BITBOUND game canvas"></canvas>
 
     <div id="scanlines"></div>
@@ -120,7 +120,7 @@
         <div class="team-grid single-team-grid">
           <label>Team Name<input id="teamName" maxlength="28" placeholder="e.g. Stack Smashers" autocomplete="off"></label>
           <div class="setup-showcase" aria-label="Cozy Christmas showcase">
-            <img src="assets/Cozy_Christmas_1280x960_Smooth.gif?v=lecture11aiv4christmasworlds" alt="Cozy Christmas snowy pixel-art village with gentle snowfall" loading="eager">
+            <img src="assets/Cozy_Christmas_1280x960_Smooth.gif?v=lecture11aiv6christmasmusic" alt="Cozy Christmas snowy pixel-art village with gentle snowfall" loading="eager">
           </div>
         </div>
 
@@ -160,7 +160,7 @@
         </section>
 
         <section class="pet-picker" aria-label="Choose a Lecture 11 companion">
-          <div class="pet-picker-head"><span>CHOOSE YOUR COMPANION</span><small>One lightweight passive perk—no effect on class points.</small></div>
+          <div class="pet-picker-head"><span>CHOOSE YOUR COMPANION</span><small>Choose one companion perk. Reindeer: press R to ride for 10 seconds.</small></div>
           <div class="pet-grid">
             <button type="button" class="pet-option selected" data-pet="index_fox" aria-pressed="true">
               <canvas id="petPreview-index_fox" width="72" height="64" aria-hidden="true"></canvas><span><b>Recursion Fox</b><small>MIN Loot Magnet</small></span>
@@ -174,6 +174,9 @@
             <button type="button" class="pet-option" data-pet="sort_bot" aria-pressed="false">
               <canvas id="petPreview-sort_bot" width="72" height="64" aria-hidden="true"></canvas><span><b>Dictionary Bot</b><small>SRT Faster Attacks</small></span>
             </button>
+            <button type="button" class="pet-option" data-pet="reindeer" aria-pressed="false">
+              <canvas id="petPreview-reindeer" width="72" height="64" aria-hidden="true"></canvas><span><b>Christmas Reindeer</b><small>R • Ride 10s • +60% speed</small></span>
+            </button>
           </div>
         </section>
 
@@ -183,7 +186,7 @@
         <div id="startError" class="error-text"></div>
         <div class="build-version">LECTURE 11 AI QUIZ v1 · 30 MCQs</div>
         <div id="performanceMode" class="performance-mode">PERFORMANCE MODE: CHECKING DEVICE…</div>
-        <div class="tiny-controls">A/D move • SPACE / SPACE×2 jump • SHIFT dash • S fast-fall/drop • J attack • 2/K Concept Power • Q weapons • E interact • C guide • H help • M music • N SFX</div>
+        <div class="tiny-controls">A/D move • SPACE / SPACE×2 jump • SHIFT dash • S fast-fall/drop • J attack • 2/K Concept Power • Q weapons • R reindeer ride • E interact • C guide • H help • M music • N SFX</div>
       </div>
     </section>
 
@@ -256,6 +259,7 @@
           <div><kbd>J</kbd><b>Attack</b><span>Use your currently equipped weapon against corrupt creatures.</span></div>
           <div><kbd>E</kbd><b>Interact</b><span>Use shrines, terminals, chests, and portals.</span></div>
           <div><kbd>1</kbd><kbd>2</kbd><kbd>3</kbd><kbd>4</kbd><b>Hotbar</b><span>Weapon, Concept Power, torch, guide.</span></div>
+          <div><kbd>R</kbd><b>Ride Reindeer</b><span>With the Christmas Reindeer selected, ride for 10 seconds at +60% running speed. Recover for 20 active gameplay seconds afterward.</span></div>
           <div><kbd>Q</kbd><b>Cycle Weapons</b><span>Switch between weapons your team has collected from enemy and boss drops.</span></div>
           <div><kbd>2</kbd><kbd>K</kbd><b>Concept Power</b><span>Every team receives one power from the 15-skill Python concept pool. Press 2 then click, or press K to cast instantly while keeping your current weapon equipped. It upgrades when you defeat mobs and bosses.</span></div>
           <div><kbd>MOUSE</kbd><b>Use selected slot</b><span>Weapon attacks, Concept Power casts, and Torches place with left click.</span></div>
@@ -300,7 +304,7 @@
     </section>
 
 
-    <div id="touchControls" class="touch-controls" aria-label="Touch game controls"><div><button data-control="a" aria-label="Move left">◀</button><button data-control="d" aria-label="Move right">▶</button></div><div><button data-control="dash">DASH</button><button data-control="jump">JUMP</button><button data-control="attack">HIT</button><button data-control="interact">E</button></div></div>
+    <div id="touchControls" class="touch-controls" aria-label="Touch game controls"><div><button data-control="a" aria-label="Move left">◀</button><button data-control="d" aria-label="Move right">▶</button></div><div><button data-control="dash">DASH</button><button data-control="jump">JUMP</button><button data-control="attack">HIT</button><button data-control="interact">E</button><button id="rideTouch" data-control="ride" hidden>RIDE</button></div></div>
 
     <section id="instructorOverlay" class="overlay">
       <div class="modal pixel-panel instructor-modal">
@@ -321,12 +325,12 @@
     </section>
 
   </div>
-  <script src="core.js?v=lecture11aiv4christmasworlds"></script>
-  <script src="questions.js?v=lecture11aiv4christmasworlds"></script>
-  <script src="vendor/codemirror/editor.js?v=lecture11aiv4christmasworlds"></script>
-  <script src="python-worker.js?v=lecture11aiv4christmasworlds"></script>
-  <script src="python-client.js?v=lecture11aiv4christmasworlds"></script>
-  <script src="python-ide.js?v=lecture11aiv4christmasworlds"></script>
-  <script src="game.js?v=lecture11aiv4christmasworlds"></script>
+  <script src="core.js?v=lecture11aiv6christmasmusic"></script>
+  <script src="questions.js?v=lecture11aiv6christmasmusic"></script>
+  <script src="vendor/codemirror/editor.js?v=lecture11aiv6christmasmusic"></script>
+  <script src="python-worker.js?v=lecture11aiv6christmasmusic"></script>
+  <script src="python-client.js?v=lecture11aiv6christmasmusic"></script>
+  <script src="python-ide.js?v=lecture11aiv6christmasmusic"></script>
+  <script src="game.js?v=lecture11aiv6christmasmusic"></script>
 </body>
 </html>
