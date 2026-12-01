@@ -1,0 +1,1 @@
+Lecture 11 question-bank replacement: 30 MCQs, original answer choices and answer key, Q14/Q19 diagrams, Q21/Q25 values, five original world slot counts. Existing code execution engine is retained but not used. Quiz labels, field guides, source metadata and cache version updated.

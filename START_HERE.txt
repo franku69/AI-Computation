@@ -1,0 +1,5 @@
+BITBOUND — LECTURE 11 AI EXPEDITION
+
+Extract all files. Double-click START_GAME.bat (Windows), or run python launch_game.py.
+Answer 30 multiple-choice questions across five worlds. Four shrines per world, then the terminal and guardian. No coding required.
+Teacher answer key: Ctrl+Shift+9; source DOCX includes instructor answers.

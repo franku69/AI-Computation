@@ -1,0 +1,6 @@
+BITBOUND — LECTURE 11 AI EXPEDITION / STATIC HOSTING
+
+Upload all files and folders to the existing repository root; enable GitHub Pages from the chosen branch and root. No build step.
+Asset query version: lecture11aiv1
+Service-worker cache: bitbound-lecture11-ai-v1
+The source DOCX contains instructor answers; client-side keys remain inspectable. This is not a secure examination system.

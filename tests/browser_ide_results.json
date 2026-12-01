@@ -1,0 +1,23 @@
+{
+  "checks": [
+    "start screen describes 30 MCQs",
+    "incomplete quiz cannot finish",
+    "first two wrong attempts free; third deducts one point",
+    "world 1 terminal clears after all assigned questions",
+    "world 2 terminal clears after all assigned questions",
+    "DFS image loads in shrine",
+    "accuracy image loads in terminal",
+    "world 3 terminal clears after all assigned questions",
+    "weighted-sum values render in shrine",
+    "context budget table renders in terminal",
+    "world 4 terminal clears after all assigned questions",
+    "world 5 terminal clears after all assigned questions",
+    "all 30 unique questions completed via UI",
+    "teacher key displays 30 answers",
+    "final completion gate opens after 30 questions and five guardians",
+    "final class points reflect original penalty rule",
+    "no browser JavaScript errors"
+  ],
+  "errors": [],
+  "scope": "Chromium UI with local assets inlined for test; combat and navigation bypassed via test-only hooks; HTTP and service worker not exercised"
+}

@@ -1,0 +1,81 @@
+{
+  "build": "cs111-lecture11-ai-computation-v1",
+  "displayName": "LECTURE 11 AI QUIZ v1 \u00b7 30 MCQs",
+  "baseArchive": "Recursion-Tuples-Sets-Dictionaries-main (1).zip",
+  "baseArchiveSHA256": "3e48f87257e0f046804456e9c53f6743eb64418feca9a5775e807a19e30641aa",
+  "multipleChoice": 30,
+  "requiredCoding": 0,
+  "codingResponse": "not-required",
+  "topicRoute": [
+    [
+      "q01",
+      "q02",
+      "q03",
+      "q04",
+      "q05",
+      "q06",
+      "q07"
+    ],
+    [
+      "q08",
+      "q09",
+      "q10",
+      "q11",
+      "q12",
+      "q13"
+    ],
+    [
+      "q14",
+      "q15",
+      "q16",
+      "q17",
+      "q18",
+      "q19"
+    ],
+    [
+      "q20",
+      "q21",
+      "q22",
+      "q23",
+      "q24",
+      "q25"
+    ],
+    [
+      "q26",
+      "q27",
+      "q28",
+      "q29",
+      "q30"
+    ]
+  ],
+  "grading": "Existing local multiple-choice answer checker",
+  "runtime": {
+    "name": "Pyodide / CPython",
+    "version": "0.28.3",
+    "binariesBundled": true,
+    "editor": "CodeMirror 5.58.3 (bundled)"
+  },
+  "sourceDOCX": "CS111_Lecture_11_30_Item_Assessment_Improved_Visuals_v2.docx",
+  "sourceDOCXSHA256": "f52c668cf17aeb752a58bd503ef75cfb8804b2ad01fb357c454ca7a379c5bba2",
+  "nativeGraderAssertions": 22,
+  "pyodideIntegrationChecks": 5,
+  "workerProtocolAssertions": 19,
+  "offlineInstallerAssertions": 7,
+  "browserUITests": "17 passed; inlined assets; test hooks bypass combat and traversal",
+  "limitations": [
+    "HTTP/HTTPS service worker and deployment not tested.",
+    "Manual combat/mobile playthrough not tested.",
+    "Client-side answer keys are inspectable."
+  ],
+  "version": "original-christmas-all-worlds-v4",
+  "notes": "Original GIF is used by a native image layer behind the transparent gameplay canvas in all five worlds, as well as the setup screen. Removed old photo backgrounds; question bank and game mechanics unchanged.",
+  "christmasAsset": {
+    "sha256": "0559b6419f02b7ef2949f39dbcdd0ccb271adc6544b88589faf55e8d9d74c4af",
+    "width": 1280,
+    "height": 960,
+    "frames": 200,
+    "frameDurationMs": 50,
+    "loopDurationMs": 10000,
+    "loop": "infinite"
+  }
+}
